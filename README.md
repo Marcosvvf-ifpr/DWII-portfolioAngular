@@ -1,10 +1,10 @@
-### Aula 27: os projetos vem da API
-
-O front busca os projetos e o catalogo na API em Node, com `fetch` dentro de um `useEffect`.
-O endereco da API fica em `src/api.js`. O arquivo `src/projetos.js` saiu: os dados moram no banco.
-
-Para a tela mostrar os dados, a API precisa estar de pe, com a porta 3000 em Public:
-
-    sudo service mariadb start
+### Aula 28: rotas, login e cadastro
+​
+O front tem dois enderecos: `/` (o Portfolio) e `/gestao` (a area de gestao). Quem troca a tela e o React Router.
+Na gestao, o login pede o token para a API (`POST /api/login`), guarda no navegador e manda no cabecalho
+`Authorization` quando cadastra um projeto (`POST /api/projetos`).
+​
+Para entrar, o usuario precisa existir no banco (Aula 24):
+​
     cd api-node
-    node server.js
+    node criar-usuario.js email senha

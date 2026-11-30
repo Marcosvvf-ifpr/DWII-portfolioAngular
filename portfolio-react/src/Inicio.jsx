@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
-import API from './api.jsx'
+//import API from './api.js'
 import CardProjeto from "./CardProjeto.jsx";
-import Catalogo from './Catalogo.jsx';
+//import Catalogo from './Catalogo.jsx';
 import Contato from './Contato.jsx';
 import Rodape from "./Rodape.jsx";
 
